@@ -38,5 +38,18 @@ window.VISUALIZATIONS = [
       "Interactive 3D map"
     ],
     "source": "Official data · Landeswahlleiter NRW / IT.NRW · Stadt Lünen"
+  },
+  {
+    "title": "ds-statistik",
+    "subtitle": "Statistik-Labor",
+    "description": "Interaktive Simulationen als Begleitmaterial zum Kurs „Data Science - Statistik“ an der WiSo der FAU.",
+    "href": "ds-statistik/",
+    "thumbnail": "ds-statistik/preview.svg",
+    "thumbnailAlt": "Simulierte Konfidenzintervalle mit markiertem wahrem Mittelwert",
+    "tags": [
+      "Statistik",
+      "Lehre"
+    ],
+    "source": "Jonas Dovern · FAU WiSo"
   }
 ];

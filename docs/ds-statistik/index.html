@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04316A">
+  <title>Statistik-Labor · Data Science – Statistik</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="math.js"></script>
+  <script defer src="graphics.js"></script>
+  <script defer src="probability.js"></script>
+  <script defer src="verteilungen.js"></script>
+  <script defer src="sampling.js"></script>
+  <script defer src="estimation.js"></script>
+  <script defer src="inference.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#station-title">Zur Simulation</a>
+  <header class="mast"><div class="wrap mast-inner"><span class="brand">FAU <i></i> WiSo</span><span>Data Science – Statistik</span></div></header>
+  <main class="wrap">
+    <div class="intro"><p class="eyebrow">Interaktive Kursbegleitung</p><h1>Statistik-Labor</h1></div>
+    <nav class="selector" aria-label="Simulation auswählen">
+      <button id="prev" class="arrow" aria-label="Vorherige Simulation">‹</button>
+      <div id="ribbon"></div>
+      <button id="next" class="arrow" aria-label="Nächste Simulation">›</button>
+    </nav>
+    <article id="station" aria-labelledby="station-title"></article>
+    <noscript>Bitte aktiviere JavaScript, um die Simulationen zu verwenden.</noscript>
+  </main>
+  <footer class="wrap">FAU WiSo <span>·</span> Lehrstuhl für Statistik und Ökonometrie</footer>
+</body>
+</html>

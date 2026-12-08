@@ -8,6 +8,7 @@ Interactive maps and figures by Jonas Dovern. This repository holds multiple ind
 - Election map: https://jonasdovern.github.io/visualizations/bundestagswahl-2025/
 - NRW state election: https://jonasdovern.github.io/visualizations/nrw-landtagswahl-2022/
 - Decision trees: https://jonasdovern.github.io/visualizations/decision-trees/
+- ds-statistik: https://jonasdovern.github.io/visualizations/ds-statistik/
 
 GitHub Pages publishes from **main → /docs**. Commits to `main` update the website automatically after the Pages deployment completes. No npm installation, framework, custom workflow, or compilation is needed.
 
@@ -27,6 +28,7 @@ GitHub Pages publishes from **main → /docs**. Commits to `main` update the web
 | `docs/decision-trees/index.html` | Standalone multilingual decision-tree introduction |
 | `docs/decision-trees/preview.jpg` | Gallery thumbnail |
 | `docs/decision-trees/LICENSE.txt` | CC BY-NC-SA 4.0 terms and R2D3 credits |
+| `docs/ds-statistik/` | Interactive simulations for the FAU WiSo course Data Science - Statistik |
 | `docs/licenses/` | Licences that accompany downloadable website files |
 | `LICENSE` | MIT licence for original project code |
 | `NOTICE.md` | Scope of third-party and official-data licences |
