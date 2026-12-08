@@ -121,7 +121,7 @@
       sessions.set(id,{settings,data:active.init(settings)});
     }
     ({settings:values,data}=sessions.get(id));makeRibbon(previousId);
-    document.title=active.short+' · Statistik-Labor';
+    document.title=active.short+' · Interaktive Kursbegleitung';
     article.innerHTML='<header class="station-head"><p class="meta">'+active.lecture+'</p><h2 id="station-title" tabindex="-1">'+active.title+'</h2><p class="question">'+active.question+'</p></header>'+
       '<section class="settings" aria-label="Parameter und Aktionen"><div class="fields"></div><div class="actions"></div></section>'+
       '<section class="results" aria-label="Simulationsergebnisse"></section><div class="sr" role="status"></div>'+

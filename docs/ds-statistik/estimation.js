@@ -41,10 +41,10 @@
     const sdN = populationVariance * Math.sqrt(2 * (n - 1)) / n;
     const sdNMinusOne = populationVariance * Math.sqrt(2 / (n - 1));
     const summaryRows = [
-      ['Simulierter Mittelwert', S.mean(estimatesN), S.mean(estimatesNMinusOne)],
-      ['Erwartungswert', populationVariance + bias, populationVariance],
-      ['Bias', bias, 0],
-      ['Standardabweichung', sdN, sdNMinusOne]
+      ['Mittelwert der simulierten Schätzwerte', S.mean(estimatesN), S.mean(estimatesNMinusOne)],
+      ['Theoretischer Erwartungswert', populationVariance + bias, populationVariance],
+      ['Theoretischer Bias', bias, 0],
+      ['Theoretische Standardabweichung', sdN, sdNMinusOne]
     ];
     const summary = '<table class="matrix"><caption class="sr">Kennzahlen der Schätzfunktionen</caption>' +
       '<thead><tr><th scope="col">Kennzahl</th><th scope="col">Divisor <i>n</i></th>' +
@@ -62,8 +62,10 @@
       summary + reading('Der Bias ist der Erwartungswert der Schätzfunktion minus σ². Mit Divisor <i>n</i> beträgt er −σ²/<i>n</i>. ' +
         'Mit Divisor <i>n</i> − 1 ist er null. Die Schätzfunktion mit Divisor <i>n</i> hat die kleinere Standardabweichung. ' +
         'Sie beträgt (<i>n</i> − 1)/<i>n</i> des Wertes für den Divisor <i>n</i> − 1. ' +
-        'Für festes σ² gehen bei wachsendem <i>n</i> Bias und Standardabweichung gegen null. Beide Schätzfunktionen sind konsistent. ' +
-        'Mehr unabhängige Stichproben verringern die Zufallsschwankungen der Histogramme und der simulierten Mittelwerte. Die theoretischen Kennzahlen bleiben gleich.');
+        'Ziehe bei gleichem <i>n</i> und σ² neue Stichproben. In der Tabelle schwankt nur der simulierte Mittelwert jeder Schätzfunktion um ihren Erwartungswert. ' +
+        'Mit mehr unabhängigen Stichproben schwankt dieser Mittelwert weniger. ' +
+        'Erhöhe nun den Stichprobenumfang <i>n</i> bei festem σ². Der Bias beim Divisor <i>n</i> nähert sich null, und die Standardabweichungen beider Schätzfunktionen gehen gegen null. ' +
+        'Beide Schätzfunktionen sind konsistent.');
   }
 
   stations.push({
