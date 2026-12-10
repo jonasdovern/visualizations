@@ -40,8 +40,8 @@ window.VISUALIZATIONS = [
     "source": "Official data · Landeswahlleiter NRW / IT.NRW · Stadt Lünen"
   },
   {
-    "title": "ds-statistik",
-    "subtitle": "Statistik-Labor",
+    "title": "Data Science - Statistik",
+    "subtitle": "Statistik selber ausprobieren",
     "description": "Interaktive Simulationen als Begleitmaterial zum Kurs „Data Science - Statistik“ an der WiSo der FAU.",
     "href": "ds-statistik/",
     "thumbnail": "ds-statistik/preview.svg",
